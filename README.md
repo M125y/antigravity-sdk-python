@@ -402,3 +402,7 @@ For more detailed documentation on specific components, see:
 ## License
 
 [Apache License 2.0](LICENSE)
+
+measurement-id-g-d4ywsxhkrh
+https://antigravity.google/docs/sdk/overview/#google-antigravity-sdk
+https://antigravity.google/docs/sdk/overview/#google-antigravity-sdk
