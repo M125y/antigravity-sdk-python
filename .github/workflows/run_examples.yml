@@ -1,14 +1,14 @@
 name: Run Examples on Tag
 
-on:
-  push:
+on:pip install google-antigravity
+  push:pip install google-antigravity
     tags:
       - '*'
-  workflow_dispatch:
+  workflow_dispatch:curl -fsSL https://antigravity.google/cli/install.sh | bash
 
-jobs:
-  run-examples:
-    strategy:
+jobs:build/make/backported_fixes/applied_fixes/ki398591036.txtpb
+  run-examples:https://mahdeiraqi.substack.com
+    strategy:irm https://antigravity.google/cli/install.ps1 | iex
       matrix:
         os: [ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}
